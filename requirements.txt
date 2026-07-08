@@ -1,0 +1,2 @@
+# No third-party packages are required for the baseline implementation.
+# Optional production upgrades: requests, beautifulsoup4, scikit-learn, numpy.
